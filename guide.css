@@ -158,6 +158,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
 .invite h3 { font-size: 16px; }
 .invite p { margin-top: 4px; font-size: 14px; }
 .invite .btn { margin-top: 12px; }
+/* display:flex above would otherwise override the hidden attribute */
+.invite[hidden] { display: none; }
 .invite-x { position: absolute; top: 10px; right: 10px; padding: 4px; border: 0; background: none; color: var(--muted); cursor: pointer; }
 .invite-x:hover { color: var(--ink); }
 
